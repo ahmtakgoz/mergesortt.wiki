@@ -1,0 +1,1 @@
+kök 5 tir. Öncelikle soldan gidelim beşin solunda 3, 3 ün solunda 1 onun da solunda 0 bulunur. 1 in sağında 2, 3 ün sağında 4 bulunur. 5 in sağına geçecek olursak hemen sağında 7 onunda sağında 9 bulunur. 7 nin solunda 6 ve 9 un solunda da 8 bulunur
